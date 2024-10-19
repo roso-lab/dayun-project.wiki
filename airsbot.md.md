@@ -1,18 +1,38 @@
 # 设备
+## 启动
+按车车上的按钮即可一键启动三个设备（车机、Jetson Orin盒子、感知塔）
+
 ## 车机（内部）
 车机运行底盘和运动控制程序，作为下位机为算力盒子提供传感器数据。
+`# 启动不需要进行额外操作（开机自动启动目录下agv_start.sh和test_agv.sh），如果没启动自行运行.`
+
+`./start_nav.sh`
+
+`./agv_start.sh`
+
+启动后会出现两个终端，自动运行.sh程序，如下（勿关闭！请保持后台运行，底盘和导航功能需要一直保持开启）
+![image](https://github.com/user-attachments/assets/dd6ab21b-bebb-4776-809c-7b4328b5d29c)
+
 
 ## 共生无界Jetson算力盒子
 盒子运行大模型和视觉识别算法，作为上位机为处理数据提供算力。
 
 `# 打开终端查看话题`
+
 `ros2 topic list`
+
 `cd ros2_ws`
+
 `source install/setup.bash`
+
 `# Run the Node`
+
 `ros2 run image_processor image_process`
+
 `# 查看及测试Topic状态`
+
 `ros2 topic info $TOPIC_NAME`
+
 `ros2 topic echo $TOPIC_NAME`
 
 
@@ -36,3 +56,5 @@
 
 俯视图
 ![image](https://github.com/user-attachments/assets/33a45f94-640c-4c22-a315-c95f5ad8eb05)
+
+如果感知塔的话题没被列出，可能是感知塔上电顺序不对，需要按按钮重启/拔掉连接感知塔的黑色电源线（一般不会发生，上电顺序影响ROS2话题通信）
