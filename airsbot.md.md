@@ -57,4 +57,10 @@
 俯视图
 ![image](https://github.com/user-attachments/assets/33a45f94-640c-4c22-a315-c95f5ad8eb05)
 
+`# 查看ros2环境初始化是否成功`
+
+`ros2 topic list`
+
+![image](https://github.com/user-attachments/assets/3af6e180-3273-41e0-a75d-652819ce4e77)
+
 如果感知塔的话题没被列出，可能是感知塔上电顺序不对，需要按按钮重启/拔掉连接感知塔的黑色电源线（一般不会发生，上电顺序影响ROS2话题通信）
