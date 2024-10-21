@@ -34,25 +34,25 @@ ros2 topic info $TOPIC_NAME
 ros2 topic echo $TOPIC_NAME
 ```
 
-正视图
+### 正视图
 ![59e3e7c2afc5a22809bb0f3772348c1](https://github.com/user-attachments/assets/40e31248-a72a-43a7-97ec-45fb19e83082)
 
-侧视图
+### 侧视图
 ![9bc3bef6a58c8990320759d08e429b4](https://github.com/user-attachments/assets/9523d55f-178a-417f-811e-f83c0ac390a1)
 
-俯视图
+### 俯视图
 ![d335c9827f703373f99549472f615b3](https://github.com/user-attachments/assets/b899d897-72e8-4caa-8a5e-eca2ad98cce9)
 
 ## MetaCam感知塔
 感知塔作为无人车的眼睛，收集点云和图像数据，提供扫描建图功能。
 
-正视图
+### 正视图
 ![感知塔正面](https://github.com/user-attachments/assets/8bdd192e-22ef-4edb-8f27-bb7f58598bdf)
 
-侧视图
+### 侧视图
 ![感知塔侧面](https://github.com/user-attachments/assets/aaf5901a-f7a6-4699-b9c9-e3c21c46a4f3)
 
-俯视图
+### 俯视图
 ![image](https://github.com/user-attachments/assets/33a45f94-640c-4c22-a315-c95f5ad8eb05)
 
 ```
@@ -69,6 +69,7 @@ ros2 topic list
 ```
 # 开启一个终端
 ssh skyland@192.168.3.102
+# source ros1 env（非常重要）
 source /opt/ros/melodic/setup.bash
 # 启动扫描service
 rosservice call /service_api/start_mapping
@@ -90,7 +91,7 @@ skyland@TITA-TW09274100:~/pcd_file$ rosrun pcl_ros pointcloud_to_pcd input:=/map
 
 # 开启另一个终端
 ssh skyland@192.168.3.102
-# 重新source成ros1环境
+# 重新source成ros1环境（非常重要）
 source /opt/ros/melodic/setup.bash
 cd map_create
 # 如果需要修改代码自行编译（catkin_make）
@@ -105,3 +106,8 @@ scp -r ./XXX.pcd gs@192.168.3.244:/home/gs/test_code
 # 在盒子的终端运行可视化脚本，运行前更改文件路径
 python visualize.py
 ```
+### 示例
+![image](https://github.com/user-attachments/assets/4b785453-a0ba-46fe-a6bc-fcad41610d8c)
+![image](https://github.com/user-attachments/assets/a6ff7630-ecc6-485f-9feb-b729813fd0ef)
+![image](https://github.com/user-attachments/assets/1df16292-2532-4ea4-8293-2e57b874d621)
+
