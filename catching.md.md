@@ -15,7 +15,24 @@
 server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 server_socket.bind(('127.0.0.1', 64001))   #本机测试
 server_socket.listen(1)
-数据格式 位置坐标
+
+数据格式 位置坐标整型和浮点型都可以
+```python
+agent1_position = [35, 1, 55]  # 示例坐标
+agent2_position = [50, 1, 55]
+agent3_position = [6, 1, 6.5]
+agent4_position = [10, 1, 2]  # 示例坐标
+agent5_position = [30, 1, 4]
+agent6_position = [50, 1, 6]
+agent7_position = [15, 1, 20]  # 示例坐标
+agent8_position = [34, 1, 6]
+agent9_position = [56, 1, 5]
+agent10_position = [10, 1, 20]  # 示例坐标
+
+# 构造数据字符串，格式为 "x1:y1:x2:y2:x3:y3"
+positions_data = f"{agent1_position}:{agent2_position}:{agent3_position}:{agent4_position}:{agent5_position}:{agent6_position}:{agent7_position}:{agent8_position}:{agent9_position}:{agent10_position}"
+# 发送数据
+client_socket.sendall(positions_data.encode('utf-8'))
 
 
 ## 输出
