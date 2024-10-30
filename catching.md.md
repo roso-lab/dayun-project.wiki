@@ -15,6 +15,7 @@
 server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)   #暂定TCP
 server_socket.bind(('127.0.0.1', 64001))   #本机测试
 server_socket.listen(1)
+```python
 
 数据格式 平面位置坐标，需要平面上的XY坐标值，不需要Z值（距离平面的高度值）。
 ```python
