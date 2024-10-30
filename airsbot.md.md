@@ -124,3 +124,7 @@ python visualize.py
 ![image](https://github.com/user-attachments/assets/a6ff7630-ecc6-485f-9feb-b729813fd0ef)
 ![image](https://github.com/user-attachments/assets/1df16292-2532-4ea4-8293-2e57b874d621)
 
+### llm+ros
+在盒子上运行llm_node.py
+在车上运行robot_run.py
+然后在盒子上输入文字指令，即可操作无人车运动
