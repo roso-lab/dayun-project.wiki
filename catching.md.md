@@ -10,7 +10,12 @@
 - **初始位置集合 (X_init)**：每个智能体的起始位置。
 - **目标位置集合 (X_goal)**：每个智能体期望到达的位置。
 
-输入的通讯与数据格式
+输入的通讯 (TCP或者UDP) 
+```python
+server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+server_socket.bind(('127.0.0.1', 64001))   #本机测试
+server_socket.listen(1)
+数据格式 位置坐标
 
 
 ## 输出
