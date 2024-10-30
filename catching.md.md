@@ -29,6 +29,10 @@
       "centerCoordinates": {
         "x": 10.0,
         "y": 20.0
+      },
+      "size": {
+        "width": 5.0,
+        "height": 3.0
       }
     },
     {
@@ -36,6 +40,10 @@
       "centerCoordinates": {
         "x": 30.0,
         "y": 40.0
+      },
+      "size": {
+        "width": 8.0,
+        "height": 4.0
       }
     }
   ],
