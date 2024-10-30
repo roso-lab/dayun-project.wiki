@@ -39,19 +39,28 @@
       }
     }
   ],
-  "robot": {
-    "id": "robot1",
-    "realTimeCenterCoordinates": {
-      "x": 15.0,
-      "y": 25.0
+  "robots": [
+    {
+      "id": "robot1",
+      "realTimeCenterCoordinates": {
+        "x": 15.0,
+        "y": 25.0
+      }
+    },
+    {
+      "id": "robot2",
+      "realTimeCenterCoordinates": {
+        "x": 35.0,
+        "y": 45.0
+      }
     }
-  }
+  ]
 }
 ```
 ## 输出
 - **控制输入 (u1, ..., uN)**：为每个智能体生成的控制输入序列，确保所有智能体能够安全地从初始位置移动到目标位置，同时避免与其他智能体和障碍物发生碰撞。
 
-### 输入具体格式
+### 输出具体格式
 输出与输入相识，通信只需要换一个端口号就可以了。
 
 
