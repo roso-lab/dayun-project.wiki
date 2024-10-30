@@ -49,7 +49,11 @@ cd ros2_ws
 source install/setup.bash
 
 # Run the Node
+
+# YOLO视觉识别
 ros2 run image_processor image_process
+# YOLO DeepSort输出检测框和轨迹
+ros run target_tracker tracking
 
 # 查看及测试Topic状态
 ros2 topic info $TOPIC_NAME
@@ -118,13 +122,40 @@ scp -r ./XXX.pcd gs@192.168.3.244:/home/gs/test_code
 
 # 在盒子的终端运行可视化脚本，运行前更改文件路径
 python visualize.py
+
+# 画出栅格图
+......
 ```
+
 ### 示例
 ![image](https://github.com/user-attachments/assets/4b785453-a0ba-46fe-a6bc-fcad41610d8c)
 ![image](https://github.com/user-attachments/assets/a6ff7630-ecc6-485f-9feb-b729813fd0ef)
 ![image](https://github.com/user-attachments/assets/1df16292-2532-4ea4-8293-2e57b874d621)
 
-### llm+ros
-在盒子上运行llm_node.py
-在车上运行robot_run.py
-然后在盒子上输入文字指令，即可操作无人车运动
+## 通过llm发布ros命令
+运行设备：盒子
+Python环境：系统环境（不是conda）
+
+### 运行robot_run.py
+```
+cd projects/py_proj/dayun_cont
+
+# 运行robot_run.py前，保证车机上已经提前启动agv_start.sh和start_nav.sh
+python3 robot_run.py
+```
+成功运行界面
+![image](https://github.com/user-attachments/assets/3fe6a7ab-2fa2-4466-9d05-7c5460b2e3c3)
+
+
+### 运行llm_node.py
+```
+# 同一个目录中，cd projects/py_proj/dayun_cont
+
+# 添加环境变量（必须，避免运行时报错）
+export SOCKS_SERVER=127.0.0.1:7890
+export all_proxy=socks5://$SOCKS_SERVER
+
+python llm_node.py
+```
+运行成功界面如下，此时小车往y方向走1m（向左前方转了一米）
+![image](https://github.com/user-attachments/assets/7eb99abc-9d26-4ba6-b71d-4e74efd3c092)
