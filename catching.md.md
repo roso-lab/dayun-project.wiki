@@ -10,30 +10,9 @@
 - **初始位置集合 (X_init)**：每个智能体的起始位置。
 - **目标位置集合 (X_goal)**：每个智能体期望到达的位置。
 
-输入的通讯 (TCP或者UDP) 
-```python
-server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)   #暂定TCP
-server_socket.bind(('127.0.0.1', 64001))   #本机测试
-server_socket.listen(1)
-```python
+输入的通讯 (TCP或者UDP，暂定TCP) 
 
 数据格式 平面位置坐标，需要平面上的XY坐标值，不需要Z值（距离平面的高度值）。
-```python
-agent1_position = [35,  55]  # 示例坐标
-agent2_position = [50, 55]
-agent3_position = [6,  6.5]
-agent4_position = [10, 2]  # 示例坐标
-agent5_position = [30,  4]
-agent6_position = [50,  6]
-agent7_position = [15, 20]  # 示例坐标
-agent8_position = [34, 6]
-agent9_position = [56, 5]
-agent10_position = [10, 20]  # 示例坐标
-
-positions_data = f"{agent1_position}:{agent2_position}:{agent3_position}:{agent4_position}:{agent5_position}:{agent6_position}:{agent7_position}:{agent8_position}:{agent9_position}:{agent10_position}"
-# 发送数据
-client_socket.sendall(positions_data.encode('utf-8'))
-
 
 ## 输出
 - **控制输入 (u1, ..., uN)**：为每个智能体生成的控制输入序列，确保所有智能体能够安全地从初始位置移动到目标位置，同时避免与其他智能体和障碍物发生碰撞。
