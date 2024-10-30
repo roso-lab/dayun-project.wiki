@@ -60,6 +60,18 @@ ros2 topic info $TOPIC_NAME
 ros2 topic echo $TOPIC_NAME
 ```
 
+## 坐标转换:相机坐标到世界坐标
+```
+# 激活局部环境
+cd ros2_ws/
+source install/setup.bash
+
+# Run the Node
+
+#坐标转换
+ros2 run test_node test_node
+```
+
 ## MetaCam感知塔
 感知塔作为无人车的眼睛，收集点云和图像数据，提供扫描建图功能。
 
