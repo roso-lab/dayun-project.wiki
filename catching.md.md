@@ -40,6 +40,15 @@ client_socket.sendall(positions_data.encode('utf-8'))
 
 输出的通讯与数据格式  输出与输入相识，通信只需要换一个端口号就可以了。
 
+## 输入的通讯 (TCP或者UDP)
+
+```python
+server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)   #暂定TCP
+server_socket.bind(('127.0.0.1', 64001))   #本机测试
+server_socket.listen(1)
+
+数据格式 平面位置坐标，需要平面上的XY坐标值，不需要Z值（距离平面的高度值）。
+
 ## 算法核心
 算法通过寻找每个智能体的分段线性路径，并利用优先级搜索协调智能体间的运动，以满足避碰和避障的要求。
 
