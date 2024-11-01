@@ -12,6 +12,9 @@
 
 # 充电
 无人车红灯闪烁说明电量不足，无法遥控。将电源线接入无人车左前轮后的充电槽口中，需对准两个卡槽后往前推到底。
+充电时小车前灯全灭，如下图。
+![8744b0c8317987112303b67fb4dcddc](https://github.com/user-attachments/assets/d782042f-2e36-4d64-9f8c-1e546eda2f20)
+
 
 # 设备及运行说明
 ## 车机（内部）
@@ -100,13 +103,16 @@ ros2 topic list
 ssh skyland@192.168.3.102
 # source ros1 env（非常重要）
 source /opt/ros/melodic/setup.bash
-# 启动扫描service
+
+# 启动扫描service，启动后感知塔亮绿灯
 rosservice call /service_api/start_mapping
 # 开启成功有如下字样
 skyland@TITA-TW09274100:~$ rosservice call /service_api/start_mapping
 success: True
 message: "request call all services successfully!"
 
+# 开启扫描后，关闭建图和摄像头获取图像时，call下列service，此时感知塔亮蓝灯
+rosservice call /service_api/stop_mapping
 
 # 进入pcd_file运行接收点云数据命令
 cd pcd_file
