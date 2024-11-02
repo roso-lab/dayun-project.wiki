@@ -32,3 +32,5 @@ ssh unitree@192.168.123.15
 password: 123
 ```
 
+3. **网络结构**
+![image](https://github.com/user-attachments/assets/51e21b20-b2ec-4e28-a4a7-2ea1b363e1ba)
