@@ -8,7 +8,7 @@
     - [车机（内部）](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#%E8%BD%A6%E6%9C%BA%E5%86%85%E9%83%A8)
     - [共生无界Jetson算力盒子](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#%E5%85%B1%E7%94%9F%E6%97%A0%E7%95%8CJetson%E7%AE%97%E5%8A%9B%E7%9B%92%E5%AD%90)
     - [MetaCam感知塔](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#MetaCam%E6%84%9F%E7%9F%A5%E5%A1%94)
-5. [通过 LLM 发布 ROS 命令](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#%E9%80%9A%E8%BF%87-LLM-%E5%8F%91%E5%B8%83-ROS-%E5%91%BD%E4%BB%A4)
+5. [通过 LLM 发布 ROS 命令](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#%E9%80%9A%E8%BF%87llm%E5%8F%91%E5%B8%83ros%E5%91%BD%E4%BB%A4)
 
 
 ***
