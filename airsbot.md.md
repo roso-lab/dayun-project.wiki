@@ -1,14 +1,14 @@
 # 目录
-1. [启动前接线](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/_edit#%E5%90%AF%E5%8A%A8%E5%89%8D%E6%8E%A5%E7%BA%BF)
-    - [供电](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/_edit#%E4%BE%9B%E7%94%B5)
-    - [有线连接](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/_edit#%E6%9C%89%E7%BA%BF%E8%BF%9E%E6%8E%A5)
-2. [启动](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/_edit#%E5%90%AF%E5%8A%A8)
-3. [充电](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/_edit#%E5%85%85%E7%94%B5)
-4. [设备及运行说明](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/_edit#%E8%AE%BE%E5%A4%87%E5%8F%8A%E8%BF%90%E8%A1%8C%E8%AF%B4%E6%98%8E)
-    - [车机（内部）](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/_edit#%E8%BD%A6%E6%9C%BA%E5%86%85%E9%83%A8)
-    - [共生无界Jetson算力盒子](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/_edit#%E5%85%B1%E7%94%9F%E6%97%A0%E7%95%8CJetson%E7%AE%97%E5%8A%9B%E7%9B%92%E5%AD%90)
-    - [MetaCam感知塔](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/_edit#MetaCam%E6%84%9F%E7%9F%A5%E5%A1%94)
-5. [通过 LLM 发布 ROS 命令](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/_edit#%E9%80%9A%E8%BF%87-LLM-%E5%8F%91%E5%B8%83-ROS-%E5%91%BD%E4%BB%A4)
+1. [启动前接线](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#%E5%90%AF%E5%8A%A8%E5%89%8D%E6%8E%A5%E7%BA%BF)
+    - [供电](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#%E4%BE%9B%E7%94%B5)
+    - [有线连接](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#%E6%9C%89%E7%BA%BF%E8%BF%9E%E6%8E%A5)
+2. [启动](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#%E5%90%AF%E5%8A%A8)
+3. [充电](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#%E5%85%85%E7%94%B5)
+4. [设备及运行说明](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#%E8%AE%BE%E5%A4%87%E5%8F%8A%E8%BF%90%E8%A1%8C%E8%AF%B4%E6%98%8E)
+    - [车机（内部）](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#%E8%BD%A6%E6%9C%BA%E5%86%85%E9%83%A8)
+    - [共生无界Jetson算力盒子](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#%E5%85%B1%E7%94%9F%E6%97%A0%E7%95%8CJetson%E7%AE%97%E5%8A%9B%E7%9B%92%E5%AD%90)
+    - [MetaCam感知塔](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#MetaCam%E6%84%9F%E7%9F%A5%E5%A1%94)
+5. [通过 LLM 发布 ROS 命令](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/#%E9%80%9A%E8%BF%87-LLM-%E5%8F%91%E5%B8%83-ROS-%E5%91%BD%E4%BB%A4)
 
 
 ***
