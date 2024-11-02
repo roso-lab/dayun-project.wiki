@@ -10,6 +10,7 @@
     - [MetaCam感知塔](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/_edit#MetaCam%E6%84%9F%E7%9F%A5%E5%A1%94)
 5. [通过 LLM 发布 ROS 命令](https://github.com/roso-lab/dayun-project/wiki/airsbot.md/_edit#%E9%80%9A%E8%BF%87-LLM-%E5%8F%91%E5%B8%83-ROS-%E5%91%BD%E4%BB%A4)
 
+
 ***
 
 # 启动前接线
@@ -25,12 +26,12 @@
     - **蓝色网线**连接感知塔。
     - **黄色网线**连接算力盒子。
 
+
 ***
+
 
 # 启动
 接好线后，按车上的启动按钮即可一键启动三个设备，一段时间后路由器有多行蓝灯亮起，如没有请移到网络信号良好开阔地或重启。
-
-***
 
 # 充电
 
@@ -45,8 +46,6 @@
 **充电状态指示**：小车前灯全灭表示正在充电。
 ![8744b0c8317987112303b67fb4dcddc](https://github.com/user-attachments/assets/d782042f-2e36-4d64-9f8c-1e546eda2f20)
 
-***
-
 # 设备及运行说明
 ## 车机（内部）
 - 负责**底盘控制**和**运动控制**，作为下位机为算力盒子提供传感器数据。
@@ -60,7 +59,9 @@
 - 启动后会自动打开两个终端，运行以上脚本，请勿关闭，保持后台运行以支持底盘和导航功能（如下图）。
 ![image](https://github.com/user-attachments/assets/dd6ab21b-bebb-4776-809c-7b4328b5d29c)
 
+
 ***
+
 
 ## 共生无界Jetson算力盒子
 - 算力盒子运行大模型和视觉识别算法，作为上位机为传感数据提供算力支持。
@@ -99,6 +100,10 @@ source install/setup.bash
 # 运行坐标转换节点
 ros2 run test_node test_node
 ```
+
+
+***
+
 
 ## MetaCam感知塔
 - 感知塔收集点云和图像等数据，支持扫描建图功能。
@@ -196,7 +201,9 @@ cd projects/py_proj/dayun_cont
 # 确保车机上已启动 agv_start.sh 和 start_nav.sh
 python3 robot_run.py
 ```
-成功运行界面
+
+运行成功界面如下
+
 ![image](https://github.com/user-attachments/assets/3fe6a7ab-2fa2-4466-9d05-7c5460b2e3c3)
 
 
