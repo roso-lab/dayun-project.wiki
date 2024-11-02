@@ -11,7 +11,14 @@
 接好线后，按车上的启动按钮即可一键启动三个设备，一段时间后路由器有多行蓝灯亮起，如没有请移到网络信号良好开阔地或重启。
 
 # 充电
-无人车红灯闪烁说明电量不足，无法遥控。将电源线接入无人车左前轮后的充电槽口中，需对准两个卡槽后往前推到底。
+无人车红灯闪烁说明电量不足，无法遥控。
+
+GX16插头：手指上下放在电源线凹陷处，大三角在下垂直地面插入（如图），只能以一种方向插入，将电源线接入无人车中。
+![_cgi-bin_mmwebwx-bin_webwxgetmsgimg__ MsgID=4421314920777746349 skey=@crypt_6503b649_d27cdde26e4313da57bee6a9ec4ecd31 mmweb_appid=wx_webfilehelper](https://github.com/user-attachments/assets/531883d2-56bb-473e-8492-f29124dea2c0)
+
+充电槽口：小车左前轮后方
+![_cgi-bin_mmwebwx-bin_webwxgetmsgimg__ MsgID=2025491774189584253 skey=@crypt_6503b649_d27cdde26e4313da57bee6a9ec4ecd31 mmweb_appid=wx_webfilehelper](https://github.com/user-attachments/assets/fde6f6a9-6555-4724-b9ce-776e19a9a7b6)
+
 充电时小车前灯全灭，如下图。
 ![8744b0c8317987112303b67fb4dcddc](https://github.com/user-attachments/assets/d782042f-2e36-4d64-9f8c-1e546eda2f20)
 
