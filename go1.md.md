@@ -47,6 +47,7 @@ password: (一个空格)
 ```
 
 ## walk_goals.py平移运动脚本运行
+- 运行脚本后，感知塔指示灯由蓝色变绿色，说明扫描功能启动（/record_fsm_node/start服务成功调用），此时设备和感知塔的ROS通信建立。
 ```
 ssh unitree@192.168.123.15
 password: 123
