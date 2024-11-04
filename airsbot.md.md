@@ -171,7 +171,7 @@ skyland@TITA-TW09274100:~/pcd_file$ rosrun pcl_ros pointcloud_to_pcd input:=/map
 [ INFO] [1646841052.764244416]: Listening for incoming data on topic /map_record_pub
 ```
 
-4. **数据传输与可视化**
+5. **数据传输与可视化**
 - 使用 `scp` 命令将生成的 PCD 文件传输到算力盒子：
 ```
 scp -r ./XXX.pcd gs@192.168.3.244:/home/gs/test_code
